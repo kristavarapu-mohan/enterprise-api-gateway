@@ -3,9 +3,17 @@ spring:
     name: gateway-service
     
 server:
-  port: 9080
+  port: 5080
 
-logging:
-  level:
-    root: INFO 
+  logging:
+    level:
+      root: INFO
+      com.enterprise.gateway: DEBUG
+
+gateway:
+ application-name: Enterprise API Gateway
+ version: 1.0.0
+ owner: Mohan Sai
+
+
 
